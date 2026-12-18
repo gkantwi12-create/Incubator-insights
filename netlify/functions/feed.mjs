@@ -1,0 +1,3 @@
+import {getStore} from '@netlify/blobs';
+import {collect} from '../../lib/collect.mjs';
+export default async()=>{let saved;const store=getStore('incubator-insights');try{saved=await store.get('source-feed',{type:'json'})}catch{}if(saved&&Date.now()-new Date(saved.fetchedAt)<3600000)return Response.json(saved,{headers:{'Cache-Control':'public,max-age=300'}});const fresh=await collect();if(fresh.items.length){await store.setJSON('source-feed',fresh);return Response.json(fresh,{headers:{'Cache-Control':'public,max-age=300'}})}if(saved)return Response.json({...saved,stale:true,warning:'Sources unavailable; last successful collection retained.'});return Response.json(fresh,{status:503})};
