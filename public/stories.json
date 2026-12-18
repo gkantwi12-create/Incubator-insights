@@ -3,14 +3,18 @@
     "id": "green-life",
     "title": "Green finance moves closer to the production floor",
     "category": "Access to finance",
-    "date": "2026-12-11",
-    "source": "Ghana Business News / GNA",
-    "url": "https://www.ghanabusinessnews.com/2026/12/11/access-bank-launches-100m-green-lending-programme-to-finance-clean-energy-investments/",
-    "summary": "Access Bank announced a US$100 million programme for solar energy, electric mobility and cleaner production, with Development Bank Ghana identified as a financing partner. Published reporting did not specify borrower rates, collateral requirements or a closing date.",
-    "why": "Enterprise support providers can help processors assess equipment costs, energy savings and repayment capacity before seeking written lender terms.",
+    "date": "2026-12-08",
+    "source": "Ghana News Agency",
+    "url": "https://gna.org.gh/2026/12/access-bank-launches-100m-green-lending-programme-to-finance-clean-energy-investments/",
+    "summary": "Access Bank Ghana announced a US$100 million programme covering solar, electric mobility and cleaner production, with Development Bank Ghana as a financing partner.",
+    "why": "For a processor, the key comparison is the monthly cost of finance against expected fuel or electricity savings. Obtain written terms and realistic equipment and maintenance costs before committing.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "14 December 2026"
+    "edition": "14 December 2026",
+    "reporting": [
+      "GNA reported that Access Green Life is intended to serve households and businesses adopting cleaner technology as well as vendors and installers that supply it. The cleaner-production component covers industry, manufacturing and agriculture.",
+      "The US$100 million is the announced programme size, not money already disbursed. The report does not specify loan rates, collateral requirements or a closing date."
+    ]
   },
   {
     "id": "activate",
@@ -19,8 +23,8 @@
     "date": "2026-12-09",
     "source": "MyJoyOnline",
     "url": "https://www.myjoyonline.com/activate-project-invests-over-gh%C2%A23-8m-in-damongo-agricultural-college-to-boost-youth-agribusiness-and-skills-development/",
-    "summary": "A reported GH¢3.86 million package at Damongo College covers innovation, agripreneurship support and scholarships. The launch took place on 9 December. This is institutional support, not a new public grant call.",
-    "why": "Training institutions and enterprise support organisations can examine partnerships that connect practical learning with facilities, business advice and routes to employment.",
+    "summary": "Damongo’s GH¢3.86 million ACTIVATE package included GH¢2.08 million for scholarships, and its teaching facility was already operating with about 6,000 fish in four ponds.",
+    "why": "Training providers can ask how the centre measures student production, sales and work placements. The announcement describes institutional funding, not an open scholarship or grant call.",
     "geography": "Ghana",
     "status": "Development",
     "edition": "14 December 2026",
@@ -28,7 +32,11 @@
       "url": "https://www.myjoyonline.com/wp-content/uploads/2026/12/image-941-1024x576.png",
       "alt": "Photo accompanying MyJoyOnline’s coverage of the ACTIVATE launch in Damongo",
       "credit": "MyJoyOnline"
-    }
+    },
+    "reporting": [
+      "MyJoyOnline reported that the investment at Damongo College of Agriculture and Allied Sciences was split between scholarships (GH¢2.08 million), innovation funding (GH¢1.24 million) and an agripreneurship support centre (GH¢540,000). A five-acre aquaponics demonstration site had begun harvesting and restocking, according to the college.",
+      "Across Ghana, the project director reported reaching 65,933 young people and said 38,928 had moved into employment or self-employment. These are project-reported national figures, separate from the Damongo investment."
+    ]
   },
   {
     "id": "nca",
@@ -37,11 +45,15 @@
     "date": "2026-12-11",
     "source": "National Communications Authority",
     "url": "https://nca.org.gh/2026/12/11/nca-directs-mtn-ghana-to-compensate-customers-affected-by-network-outage/",
-    "summary": "The NCA directed automatic compensation after the 9 December outage. The approved scheme must be implemented within seven days of regulatory approval; the directive itself does not confirm payment.",
-    "why": "Businesses relying on mobile payments, online sales and remote coaching need a workable backup channel and a record of failed transactions.",
+    "summary": "After an MTN outage hit voice and data services, the regulator ordered compensation for affected prepaid and postpaid customers, subject to approval of the scheme.",
+    "why": "Businesses that take payments or orders by phone should retain transaction references and provide customers with an alternative contact channel during outages.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "14 December 2026"
+    "edition": "14 December 2026",
+    "reporting": [
+      "The NCA reported that MTN linked the disruption to an air-conditioning failure at an Accra switching facility. The operator reported full restoration at 12:47 a.m. on 10 December. The NCA set a 5 p.m. deadline on 11 December for MTN’s incident report and compensation proposal.",
+      "The seven-day implementation clock begins when the NCA approves the compensation scheme, not on the date of the outage. The directive itself does not establish when any customer received compensation."
+    ]
   },
   {
     "id": "districts",
@@ -50,11 +62,15 @@
     "date": "2026-12-11",
     "source": "Kumasi Mail",
     "url": "https://kumasimail.com/every-district-must-have-active-led-strategy-by-2028-ndpc-director-general/",
-    "summary": "NDPC reiterated a target for every district to have an active Local Economic Development strategy by 2028. The reported statement emphasised enterprise growth and job creation. It did not announce a grant window.",
-    "why": "District assemblies and local enterprise support providers can agree on practical delivery roles, measurable outcomes and budgets.",
+    "summary": "The NDPC wants every district to have an active local economic development strategy by 2028. Some pilot districts have already tested an investment toolkit.",
+    "why": "A hub can help its assembly turn a local value-chain opportunity into a concrete proposal with verified supplier volumes, likely buyers and documented infrastructure needs.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "14 December 2026"
+    "edition": "14 December 2026",
+    "reporting": [
+      "Kumasi Mail reports that the NDPC director-general asked assemblies to integrate local economic development into their medium-term plans. The toolkit, developed with UNDP, helps districts assess investment readiness, select promising sectors and turn opportunities into proposals.",
+      "The 2028 milestone is an implementation target. The remarks emphasised enterprise growth and jobs as measures of success and did not announce funding for individual businesses."
+    ]
   },
   {
     "id": "cashew",
@@ -63,11 +79,15 @@
     "date": "2026-12-05",
     "source": "Ghana News Agency",
     "url": "https://gna.org.gh/2026/12/i-never-announced-a-ban-mahama-clarifies-cashew-export-policy/",
-    "summary": "The President described the intended policy as a 90-day delay in raw-cashew exports at the start of the season, rather than a permanent prohibition. Detailed operating arrangements still require confirmation.",
-    "why": "Processors, aggregators and cooperatives should obtain written guidance and agree quality, volume and payment terms before committing seasonal finance.",
+    "summary": "The President described a 90-day delay in raw cashew exports at the start of the season, intended to give Ghanaian processors first access to supply.",
+    "why": "Farmers and aggregators should confirm start dates, purchasing commitments and payment terms before locking in volumes for either processors or exporters.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "7 December 2026"
+    "edition": "7 December 2026",
+    "reporting": [
+      "GNA reported that the President clarified his remarks after traders understood them to mean a permanent ban. He cited about 262,000 tonnes of national cashew production and about 31,000 tonnes of annual capacity at the Techiman facility. The factory figure alone is roughly 12% of the production figure he cited.",
+      "The intervention is intended to give domestic factories time to secure raw nuts. His remarks set out the policy intent; they do not establish the final operating rules, exemptions or enforcement arrangements."
+    ]
   },
   {
     "id": "grr",
@@ -76,11 +96,15 @@
     "date": "2026-12-02",
     "source": "Ghana Association of Banks",
     "url": "https://gab.com.gh/",
-    "summary": "The association published an 8.77% Ghana Reference Rate effective 2 December. This is a benchmark, not the final interest rate charged to an individual borrower.",
-    "why": "Entrepreneurs can ask lenders for updated quotations and compare margins, fees and repayment terms.",
+    "summary": "The Ghana Association of Banks published an 8.77% Ghana Reference Rate effective 2 December 2026, to remain in place for at least 30 working days.",
+    "why": "When comparing lenders, ask for the benchmark, margin and fees separately, then compare total cash repayments over the same loan term.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "7 December 2026"
+    "edition": "7 December 2026",
+    "reporting": [
+      "The figure is a benchmark for loan pricing. It is not a quote for a particular borrower. A lender’s margin, fees and repayment schedule can materially affect the total amount a business pays.",
+      "The association’s notice establishes the benchmark and its effective date; it does not tell borrowers whether an existing loan will reprice or whether fees will change."
+    ]
   },
   {
     "id": "roundtable",
@@ -89,11 +113,15 @@
     "date": "2026-12-01",
     "source": "MyJoyOnline",
     "url": "https://www.myjoyonline.com/crossboundary-roundtable-secures-commitments-to-expand-financing-for-youth-and-women-led-smes/",
-    "summary": "A 1 December roundtable produced commitments on unsecured lending, guarantees and business support for women and young entrepreneurs. The cited report was published on 7 December. Detailed product eligibility was not announced.",
-    "why": "Incubators and lenders can coordinate referrals around verified records, cash flow and the practical needs of smaller firms.",
+    "summary": "Participating banks had issued more than 800 BRIDGE-in Agriculture loans by 31 October 2026, with 51.4% going to first-time borrowers.",
+    "why": "Lenders and enterprise advisers can use referral data to distinguish firms that need stronger records from those rejected primarily because they lack collateral.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "7 December 2026"
+    "edition": "7 December 2026",
+    "reporting": [
+      "Joy Business reported that a 1 December roundtable used the lending experience to examine why youth- and women-led enterprises still struggle to borrow. A CrossBoundary partner cited collateral requirements that can reach 125% of the amount borrowed.",
+      "The meeting secured commitments to improve access, but the report does not give new application terms for those commitments. The more than 800 loans refer to disbursements already reported by the programme, not future promises."
+    ]
   },
   {
     "id": "nadkansco",
@@ -102,8 +130,8 @@
     "date": "2026-11-16",
     "source": "Ghana Free Zones Authority",
     "url": "https://gfza.gov.gh/from-ghanaian-farms-to-global-markets-president-mahama-commissions-nadkansco-cashew-processing-factory-a-free-zone-enterprise/",
-    "summary": "Nadkansco was commissioned on 16 November with stated capacity of 100 tonnes of raw cashew a day. Capacity and projected jobs should be distinguished from verified throughput and employment.",
-    "why": "Local grower networks and training providers can seek actual procurement specifications, payment terms and recruitment needs.",
+    "summary": "Techiman’s new cashew plant has capacity to process 100 tonnes a day. Its operator says it trained 1,247 farmers in four weeks to help build its supply base.",
+    "why": "For Bono East farmer groups, the next question is what the processor will buy, at what quality and on what payment terms. Those details matter more for a supply agreement than the plant’s nameplate capacity.",
     "geography": "Ghana",
     "status": "Development",
     "edition": "23 November 2026",
@@ -111,7 +139,11 @@
       "url": "https://gfza.gov.gh/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-17-at-04.40.04.jpg-760x760.jpeg",
       "alt": "Image accompanying the Ghana Free Zones Authority’s Nadkansco commissioning report",
       "credit": "Ghana Free Zones Authority"
-    }
+    },
+    "reporting": [
+      "The Ghana Free Zones Authority reported that Nadkansco commissioned the plant on 16 November. The operator is developing an outgrower scheme to source raw cashew from farmers. Management estimated about US$40 million in annual foreign exchange earnings if the factory can operate consistently throughout the year.",
+      "The authority cited projections of about 1,500 direct and 3,000 indirect jobs. Those are forecasts; the 100 tonnes per day is installed capacity, not measured throughput."
+    ]
   },
   {
     "id": "nap",
@@ -120,11 +152,15 @@
     "date": "2026-11-20",
     "source": "Information Services Department",
     "url": "https://www.isd.gov.gh/nap-exceeds-enrollment-target-by-43-per-cent-as-14335-apprentices-sign-up/",
-    "summary": "Government promoted NAP Connect at the first National Apprenticeship Programme graduation to connect trained workers with employers and customers. Access for graduates of other programmes was not established in the announcement.",
-    "why": "The transition from training to income needs customer discovery, visible portfolios and follow-up on paid work.",
+    "summary": "Ghana’s apprenticeship pilot enrolled 14,335 people, 43% above target. The government reported that 13,309 completed training, including 10,325 women.",
+    "why": "Training organisations can track customer enquiries, paid jobs and repeat work after graduation to see whether job matching works.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "23 November 2026"
+    "edition": "23 November 2026",
+    "reporting": [
+      "The Information Services Department reports that graduates came from all 16 regions and included 112 persons with disabilities. Training lasts three to 18 months, depending on the trade, with 70% of instruction allocated to practical work.",
+      "The President promoted NAP Connect as a way for graduates to reach clients and employers, and announced a plan to train at least 50,000 apprentices in 2027. Training completions do not show how many graduates have secured paid work."
+    ]
   },
   {
     "id": "gepa",
@@ -133,11 +169,15 @@
     "date": "2026-10-23",
     "source": "Citi Newsroom",
     "url": "https://www.citinewsroom.com/2026/10/gepa-to-sponsor-at-least-500-smes-for-november-export-fair/",
-    "summary": "GEPA announced sponsorship for at least 500 SMEs at the November export fair. The event has ended; the announcement remains in the archive as context.",
-    "why": "Future exhibitions are more useful when enterprises arrive with clear prices, reliable supply and buyer-ready packaging.",
+    "summary": "GEPA pledged to sponsor at least 500 SMEs for the 18–22 November Ghana Export and SME Fair at Black Star Square, Accra.",
+    "why": "For a similar fair, prepare a price list, production capacity and buyer follow-up plan. Track qualified contacts and subsequent orders to judge the value of attending.",
     "geography": "Ghana",
     "status": "Past event",
-    "edition": "26 October 2026"
+    "edition": "26 October 2026",
+    "reporting": [
+      "Citi Newsroom reported that GEPA announced the support during the launch of the Accra Trade House and Friday Market. The fair was designed to put businesses in front of potential buyers and commercial partners across several sectors.",
+      "The 500 figure was a sponsorship commitment announced ahead of the fair, not verified attendance or sales. The event dates have passed."
+    ]
   },
   {
     "id": "solis",
@@ -146,8 +186,8 @@
     "date": "2026-10-20",
     "source": "UNCDF",
     "url": "https://www.uncdf.org/article/9356/from-invisible-to-investable-digitizing-ghanas-msme-transactions",
-    "summary": "UNCDF described a Solis pilot using three months of transaction history to assess working-capital applications. Published results relate to June 2026, not October disbursements.",
-    "why": "Record keeping has a practical financing use when lenders can assess business activity consistently.",
+    "summary": "A Ghanaian pilot recorded GH¢2.1 million in cash transactions digitally and used merchant records to support GH¢600,000 in working-capital loans.",
+    "why": "A trader who receives cash can still build evidence of turnover. Enterprise advisers can start by helping traders record sales consistently and reconcile them against deposits. The pilot’s repayment result is not a nationwide lending outcome.",
     "geography": "Ghana",
     "status": "Development",
     "edition": "26 October 2026",
@@ -155,7 +195,11 @@
       "url": "https://cdn.sanity.io/images/gov7sdcr/production/de63091a6e44c972263d4816d9741c505e02024f-1920x712.jpg?auto=format&fit=max&w=1920",
       "alt": "Handmade accessories and sandals displayed on a table",
       "credit": "UN Capital Development Fund"
-    }
+    },
+    "reporting": [
+      "UNCDF reports that Solis’s Merchant Portal went from recording a GH¢10 transaction in October 2025 to capturing GH¢2.1 million in MSME cash transactions by June 2026. The pilot brought 1,800 business owners into formal savings for the first time. UNCDF reports 97% repayment on the loans it describes.",
+      "UNCDF plans to take the same approach into Ghana’s MSME Digital Gateway, so businesses could build a financial record as they trade. That integration is a plan; the loan figures come from the Solis pilot."
+    ]
   },
   {
     "id": "miga",
@@ -164,11 +208,15 @@
     "date": "2026-12-03",
     "source": "MIGA / World Bank Group",
     "url": "https://www.miga.org/press-release/world-bank-group-firstrand-boost-small-business-lending-climate-finance-and-jobs",
-    "summary": "MIGA issued US$333 million in capital optimisation guarantees covering subsidiaries in Ghana, Eswatini, Namibia and Zambia. The amount is regional and is not a Ghana-only grant allocation.",
-    "why": "Development finance can strengthen lending capacity, but businesses still need the participating bank’s product terms and credit assessment.",
+    "summary": "A US$333 million guarantee package is intended to free up FirstRand lending capacity in four markets, including Ghana.",
+    "why": "Ghanaian firms should ask FNB Ghana which products are available, how applications are assessed and whether existing lending terms have changed.",
     "geography": "Africa",
     "status": "Development",
-    "edition": "7 December 2026"
+    "edition": "7 December 2026",
+    "reporting": [
+      "MIGA issued capital optimisation guarantees to FirstRand so its FNB subsidiaries in Ghana, Eswatini, Namibia and Zambia can expand lending to smaller businesses, including women-led firms. The announced climate-project component concerns Eswatini and Namibia.",
+      "The US$333 million is the value of the regional guarantees. It is not a Ghana-only lending allocation, direct grant or confirmation that a business has qualified."
+    ]
   },
   {
     "id": "axian",
@@ -177,11 +225,15 @@
     "date": "2026-09-02",
     "source": "African Development Bank",
     "url": "https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-and-axian-launch-digital-finance-programme-support-34000-women-led-businesses-africa-96453",
-    "summary": "The programme targets 34,000 women-led MSMEs in Madagascar, Tanzania and Senegal. This September announcement is included as an African reference, not an open opportunity for Ghanaian applicants.",
-    "why": "Ghana’s ecosystem can examine how financial products are paired with business support and digital inclusion.",
+    "summary": "AfDB and AXIAN announced a digital finance programme targeting 34,000 women-led firms across Madagascar, Tanzania and Senegal.",
+    "why": "Ghanaian hubs and lenders can examine whether pairing payment adoption with business support improves lending readiness, and measure repeat use as well as enrolment.",
     "geography": "Africa",
     "status": "Development",
-    "edition": "African perspectives"
+    "edition": "African perspectives",
+    "reporting": [
+      "The partnership addresses gaps in finance, digital tools and business support. Linking those services can help an entrepreneur use digital payments in day-to-day trading while building a record that a lender can assess.",
+      "The 34,000 figure is the programme’s target across three markets, not a reported result. Ghana is not among the named countries."
+    ]
   },
   {
     "id": "bridge-grant",
@@ -190,11 +242,15 @@
     "date": "2026-10-23",
     "source": "MSME Africa",
     "url": "https://msmeafricaonline.com/call-for-applications-bridge-in-agriculture-pitch-competition-2026-offers-up-to-10000-in-grant-funding-for-smes/",
-    "summary": "Published listings described awards of US$5,000, US$3,000 and US$2,000 for entrepreneurs aged 18–35. The reported application deadline was 9 November 2026 and has passed. Primary form terms were not independently readable in the original briefing.",
-    "why": "Future applicants benefit from maintaining revenue evidence, clear budgets and a concise growth plan.",
+    "summary": "BRIDGE-in Agriculture advertised three prizes of US$5,000, US$3,000 and US$2,000. The application window has closed.",
+    "why": "For the next comparable call, prepare a budget that connects the specific expense to more sales, lower unit costs or higher production capacity.",
     "geography": "Ghana",
     "status": "Closed",
-    "edition": "26 October 2026"
+    "edition": "26 October 2026",
+    "reporting": [
+      "MSME Africa reported a total grant pool of US$10,000 for the 2026 pitch competition. It said selected businesses could put the funding toward working capital, equipment or expansion, subject to the grant conditions.",
+      "The application deadline was 23:59 GMT on 9 November 2026. US$10,000 was the combined prize pool, not the amount available to each winner."
+    ]
   },
   {
     "id": "ai-professionals",
@@ -203,24 +259,32 @@
     "date": "2026-10-23",
     "source": "MyJoyOnline",
     "url": "https://www.myjoyonline.com/giz-seeks-private-sector-partners-for-ai-training-programme-targeting-120-graduates/",
-    "summary": "GIZ sought employer challenges and skills gaps for AI training targeting 120 tertiary graduates. The programme had already been announced in September; the October development was employer engagement.",
-    "why": "Workplace projects can connect digital learning with inventory, sales analysis and customer acquisition needs.",
+    "summary": "GIZ sought employers to design real projects for 120 tertiary graduates in a three-month applied AI programme.",
+    "why": "A food processor could propose a specific project, such as comparing stock records with orders to identify recurring shortages, and judge the result against time saved or fewer stockouts.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "26 October 2026"
+    "edition": "26 October 2026",
+    "reporting": [
+      "MyJoyOnline reported four training tracks: creative work, business intelligence and analytics, software development, and e-commerce and digital marketing. Employers were invited to help identify skill gaps, contribute to the curriculum and offer workplace problems for learners to solve before certification.",
+      "Agribusiness was a priority, but companies in other sectors could also contribute. The October report described the expected first intake and does not establish a current application window."
+    ]
   },
   {
     "id": "orc",
     "title": "Business-name renewal deadline makes registration maintenance a priority",
     "category": "Policy & formalisation",
-    "date": "2026-11-04",
+    "date": "2026-11-06",
     "source": "Ghanaian Times",
     "url": "https://ghanaiantimes.com.gh/orc-to-cancel-unrenewed-business-names-from-january-17/",
-    "summary": "ORC announced 17 January 2027 as the deadline for outstanding business-name renewals. This archived notice should be checked against current ORC guidance before action.",
-    "why": "Enterprise formalisation requires continued compliance after initial registration.",
+    "summary": "The ORC warned that affected business names with outstanding renewals could be cancelled from 17 January 2027.",
+    "why": "For an enterprise preparing to bid or apply for finance, checking renewal status early can prevent problems when a buyer or lender verifies registration.",
     "geography": "Ghana",
     "status": "Deadline: 17 January 2027",
-    "edition": "9 November 2026"
+    "edition": "9 November 2026",
+    "reporting": [
+      "Ghanaian Times reported that affected owners were asked to pay outstanding fees and update details such as their address or activity. It listed ORC offices and the *222# USSD service as renewal channels, and said owners who no longer trade under the name could notify the ORC in writing.",
+      "This is an archived report of the notice, not a live status check for an individual registration. Verify the deadline and your status directly with the ORC."
+    ]
   },
   {
     "id": "fda-gea",
@@ -229,11 +293,15 @@
     "date": "2026-11-04",
     "source": "My XYZ Online",
     "url": "https://myxyzonline.com/gh-enterprises-agency-signs-mou-with-fda-to-open-regulatory-access-to-msmes/",
-    "summary": "A reported agreement provides for FDA services through selected GEA offices. The announcement did not identify all participating offices or confirm their start dates.",
-    "why": "Food processors should confirm their local referral route and compliance requirements before approaching retailers.",
+    "summary": "A GEA–FDA agreement aims to give small businesses a route to FDA services through selected GEA offices.",
+    "why": "A processor can ask its local GEA office where to obtain guidance on facility requirements, documentation and labelling before spending on packaging or negotiating a retail listing.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "9 November 2026"
+    "edition": "9 November 2026",
+    "reporting": [
+      "My XYZ Online reported that the partnership would use GEA’s local presence to improve access to regulatory guidance and support. It is particularly relevant to enterprises that need to understand how to formalise and meet FDA requirements before selling through larger outlets.",
+      "The report does not list every participating office or say when service begins at each location. The agreement does not itself grant product approval."
+    ]
   },
   {
     "id": "sawa",
@@ -242,11 +310,15 @@
     "date": "2026-11-02",
     "source": "Ghana News Agency",
     "url": "https://gna.org.gh/2026/11/sawa-programme-targets-60000-young-women-for-aquaculture-jobs/",
-    "summary": "SAWA partners signed implementation agreements for an initiative targeting work opportunities for women aged 18–35 in tilapia and catfish value chains. The original briefing did not verify Middle Belt intake dates.",
-    "why": "Processing, aggregation and marketing can offer entry points alongside primary production.",
+    "summary": "The SAWA aquaculture programme targets work opportunities for 60,000 young women. It also aims to add 50,000 tonnes of domestic fish output.",
+    "why": "Enterprise advisers can map entry points by capital needs: processing or marketing may suit some applicants better than stocking and operating a pond.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "9 November 2026"
+    "edition": "9 November 2026",
+    "reporting": [
+      "GNA reports that the initiative focuses on inland tilapia and catfish production but also opens routes into hatcheries, feed, aggregation, processing and marketing. Organisers said previous aquaculture experience was not required and that some training had begun.",
+      "The jobs and production figures are programme targets, not achieved results. The report does not establish current intake dates for the Middle Belt."
+    ]
   },
   {
     "id": "gcb",
@@ -255,11 +327,15 @@
     "date": "2026-11-04",
     "source": "Citi Newsroom",
     "url": "https://www.citinewsroom.com/2026/11/gcb-bank-targets-sme-funding-gap-with-new-credit-facilities/",
-    "summary": "GCB presented contract finance, account activity-based lending and invoice discounting at a business clinic. Published ceilings are not guaranteed approvals; full underwriting terms require bank confirmation.",
-    "why": "Businesses with credible orders or unpaid invoices may need a different product from those seeking start-up capital.",
+    "summary": "GCB described contract financing of up to GH¢5 million and a separate option for suppliers waiting to be paid on completed work.",
+    "why": "Suppliers can prepare the award letter, contract, invoice and evidence of delivery, then ask the bank for its current requirements and fees.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "9 November 2026"
+    "edition": "9 November 2026",
+    "reporting": [
+      "Citi Newsroom reported that at GCB’s Tema business clinic, a bank official said a business with an awarded contract could seek up to GH¢5 million without collateral or financial statements under the facility described. For work already completed and invoiced, the bank said it could advance part of the invoice value while waiting for payment.",
+      "The first product helps a business perform a contract; the second helps bridge the wait for the buyer to pay. The ceiling is not an approval or a published total cost of borrowing."
+    ]
   },
   {
     "id": "bds-standard",
@@ -268,11 +344,15 @@
     "date": "2026-11-14",
     "source": "Ghana News Agency",
     "url": "https://gna.org.gh/2026/11/ghana-adopts-first-national-standards-for-business-development-services/",
-    "summary": "Stakeholders validated a national standard for business development services. The reported framework covers service quality, inclusion, governance, digital transformation and monitoring. A certification timetable was not established in the briefing.",
-    "why": "Support organisations can review coaching quality and the evidence used to track enterprise outcomes.",
+    "summary": "Five enterprise-support providers pre-tested Ghana’s new business development services standard, which includes a diagnostic framework and an impact tracker.",
+    "why": "Enterprise support organisations can compare their client assessments and outcome tracking against the new standard before the pilot. Lenders can use that work to clarify what documentation they accept in referrals.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "16 November 2026"
+    "edition": "16 November 2026",
+    "reporting": [
+      "GNA reports that the standard has 18 chapters and 12 annexes covering service quality, inclusion, monitoring, digital adoption and professional conduct. It offers checklists that providers can use to assess their own practices.",
+      "The roadmap envisages pilot certification and a public register in 2027, followed by a national rollout in 2028. The schedule is a plan, not proof that certification has opened."
+    ]
   },
   {
     "id": "poultry-budget",
@@ -280,24 +360,32 @@
     "category": "Agribusiness",
     "date": "2026-11-12",
     "source": "Ministry of Finance",
-    "url": "https://mofep.gov.gh/sites/default/files/budget-statements/2027-Budget-Speech.pdf",
-    "summary": "The budget proposed dedicating at least 40% of Ghana EXIM Bank levy revenue to poultry from 2027 and lifting a cap on earmarked youth employment funding. These were budget measures, not an open borrower call.",
-    "why": "Poultry and feed enterprises can prepare records and financing needs while awaiting implementation terms.",
+    "url": "https://presidency.gov.gh/wp-content/uploads/2026/11/2026_11_12_2027-Budget-Final.pdf#page=95",
+    "summary": "Ghana’s 2027 budget earmarks at least 40% of the EXIM Bank levy for poultry and says another GH¢1 billion would be freed for youth employment and apprenticeships.",
+    "why": "Poultry enterprises can prepare flock, feed, sales and cash-flow records now, then check Ghana EXIM Bank’s borrower terms when they are published.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "16 November 2026"
+    "edition": "16 November 2026",
+    "reporting": [
+      "The budget assigns Ghana EXIM Bank responsibility for financing commercial poultry and feed production from 2027 to 2030 under the New Economy Programme. Poultry farms and feed producers are named as intended beneficiaries.",
+      "The 40% applies to levy revenue, not to the share of a producer’s costs that government will cover. The GH¢1 billion is a separate youth funding estimate, not a poultry allocation. The budget is not a call for applications."
+    ]
   },
   {
     "id": "mpc",
     "title": "Policy-rate alignment is distinct from an individual borrower’s cost",
     "category": "Access to finance",
-    "date": "2026-11-18",
+    "date": "2026-12-10",
     "source": "Bank of Ghana",
-    "url": "https://www.bog.gov.gh/wp-content/uploads/2026/11/MPC-Press-Release-November-2026.pdf",
-    "summary": "The Bank aligned the monetary policy rate from 14% to 11% and changed its operating framework. It described the decision as alignment with prevailing market conditions.",
-    "why": "Enterprises should compare actual lender quotations rather than assume that a policy-rate change is passed through in full.",
+    "url": "https://www.bog.gov.gh/wp-content/uploads/2026/12/MPC-Decision-Statement-November-2026-101226.pdf",
+    "summary": "The Bank of Ghana aligned its policy rate from 14% to 11% and shortened its main open-market instrument from 14 days to seven.",
+    "why": "Ask for a written offer with the interest rate, fees and cash repayment schedule before revising a business budget around the policy decision.",
     "geography": "Ghana",
     "status": "Development",
-    "edition": "23 November 2026"
+    "edition": "23 November 2026",
+    "reporting": [
+      "The Bank’s published account of its 16–18 November MPC meetings says the decision was taken by majority vote. It also narrowed the operating band around the policy rate from four percentage points on either side to one.",
+      "Those changes govern monetary operations and money-market signals. The announcement does not show whether or when a lender will reprice an individual MSME loan."
+    ]
   }
 ]
